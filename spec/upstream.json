@@ -1,0 +1,11 @@
+{
+  "repository": "gtema/openstack",
+  "ref": "main",
+  "commit": "15e60c49810754575cabf5f7023b4df164f459c0",
+  "source_dir": "openstack_types/data/key-manager",
+  "source_path": "openstack_types/data/key-manager/v1.3.yaml",
+  "versioned": true,
+  "sha256": "747642520b8db12e26c6a211bc32a9e8b0edafb63645577c342471611f6ce4d6",
+  "spec_version": "1.3",
+  "title": "OpenStack key-manager API"
+}
